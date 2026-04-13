@@ -1,0 +1,8 @@
+.card02-body{
+    width: auto;
+    height: auto;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content:space-around;
+    margin-top: 95px;
+}

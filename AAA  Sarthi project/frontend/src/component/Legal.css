@@ -1,0 +1,41 @@
+.img-legal{
+    width: 500px;
+    height: 561px;
+}
+
+.legal-body{
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 100%;
+    justify-content: space-evenly;
+    background-color: #f7f8fa;
+    margin-top: -85px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.legal-img-box{
+    width: 550px;
+    display: flex;
+    justify-content: center;
+    height: 561px;
+    background-color: white ;
+}
+
+.legal-containers{
+    margin-top: 50px;
+}
+
+.legal-txt{
+    background-color: #8BCD2B;
+    height: 50px;
+    color: #fbff00;
+    font-size: 22px;
+    text-shadow: 1px 2px 2px #0f6400;
+    box-sizing: border-box;
+    display:block;
+    text-align: center !important;
+    font-family: 'Roboto', sans-serif;
+    font-weight: normal;
+    font-style: normal;
+}

@@ -1,0 +1,86 @@
+.about-us-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    position: relative;
+    /* background-color: #222; */
+    color: #fff;
+  }
+  
+  .about-us-content {
+    text-align: center;
+    position: absolute;
+    z-index: 3;
+    margin-bottom: 90px;
+  }
+  
+  .about-us-title {
+    font-size: 4rem;
+    margin-bottom: 2rem;
+    line-height: 1px;
+    letter-spacing: -1px;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .about-us-nav {
+    display: inline-block;
+  }
+  
+  .about-us-nav-link {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.5rem;
+    font-family: 'Poppins', sans-serif; 
+    margin: 0 1rem;
+  }
+
+  .about-us-nav-link1 {
+    text-decoration: none;
+    color: #ff5600;
+    font-family: 'Poppins', sans-serif; 
+    font-size: 1.5rem;
+    margin: 0 1rem;
+  }
+  
+  .about-us-nav-separator {
+    font-size: 2rem;
+  }
+  
+  .about-us-img-container {
+    background-image: url('C:\Users\Asus\OneDrive\Desktop\AAA  Sarthi project\frontend\src\component\assets\business-people.jpg');
+  background-size: 100% 80%;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: -10px;
+    z-index: 1;
+  }
+  
+  .about-us-sarthi-container {
+    position:absolute;
+    z-index: 2;
+    width: 100%;
+    height: 80%;
+     /* background-color: rgba(6, 4, 4, 0.1);  */
+     background-color: black;
+     opacity: .7;
+     color:black;
+     -webkit-text-stroke-width: 2px;
+     -webkit-text-stroke-color: #3d3d3d;
+     font-size: 250px;
+     font-weight: 700;
+     letter-spacing: -3px;
+     font-family: 'Poppins', sans-serif; 
+     display: flex;
+     justify-content: center;
+     text-align: center;
+     margin-top: -100px;
+  
+  }

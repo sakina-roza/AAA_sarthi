@@ -1,0 +1,40 @@
+.main{
+    margin: 0;
+    padding: 0;
+    position:relative;
+    
+}
+
+.prenav {
+    background-color:  #8bcd2b;
+    padding-right: 160px;
+}
+
+.preul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.preli {
+    float: right;
+}
+
+
+
+
+.preli a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 9px 6px 9px;
+    text-decoration: none;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.preli a:hover {
+    background-color: #111;
+}

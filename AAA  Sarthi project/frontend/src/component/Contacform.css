@@ -1,0 +1,137 @@
+.contactus-body{
+    padding:60px 240px;
+    width: auto;
+    height:600px;
+    background: #f7f7f7;
+    text-align: center;
+    margin-top: -88px;
+    margin-bottom: -70px;
+    position: relative;
+    z-index: 1;
+    font-family: 'Roboto', sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 16px;
+}
+
+
+
+.contactus-div1{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contactus-grp{
+    display: flex;
+    width: 453px;
+    margin-top: 25px;
+    height:70px;
+    color: #f7f7f7;
+    background:white;
+    font-size: 16px;
+    font-weight: 400;
+    border: none;
+    padding: 0 0 0 20px;
+    border: none;
+}
+
+.txt-contactus{
+    width: 100%;
+    border: none;
+    font-size: 16px;
+    color:#a5a5a5 ;
+}
+
+.txt-contactus:hover{
+    border: none;
+    
+}
+
+#fas-contactus{
+    color: orangered;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10%;
+    font-size: 16px;
+
+}
+#select-cus{
+    width: 99.3%;
+    border-radius: 0%;
+    height: 30vh;
+    background-color: white;
+    border: none;
+}
+
+.contactus-div2{
+    margin-top: 25px;
+    padding: 0;
+
+}
+
+#dropdown-1{
+    display: flex;
+    width: 467px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    font-weight: 700;
+    font-family: 'poppins' sans-serif;
+    height:70px;
+    color: #a5a5a5;
+    background:white;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Poppins' sans-serif;
+    border: none;
+}
+
+#dropdown-2{
+    width: 467px ;
+    height: 50px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    font-weight: 700;
+    font-family: 'poppins' sans-serif;
+    color:#f7f7f7;
+    background:white;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Poppins' sans-serif;
+    border: none;
+}
+
+#dropdown-2:hover{
+
+    border: none;
+}
+
+.contactus-div3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 200px;
+}
+
+.btn-con1{
+
+    color: #f7f7f7;
+    background-image: linear-gradient(to left, rgb(255, 86, 0) 0%,  rgb(255, 86, 0) 50%,rgb(255, 167, 5) 100%);
+    width: 210px;
+    height: 55px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Poppins' sans-serif;
+    border-radius: 30px;
+    transition: 0.6s ;
+    cursor: pointer;
+}
+
+.btn-con1:hover{
+    background-image: linear-gradient(to right, rgb(255, 86, 0) 0%,  rgb(255, 86, 0) 50%,rgb(255, 167, 5) 100%);
+    
+}

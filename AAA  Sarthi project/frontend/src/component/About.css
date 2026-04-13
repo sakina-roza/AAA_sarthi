@@ -1,0 +1,32 @@
+.ab-body{
+    width: 96%;
+    height: auto;
+    display: flex;
+    padding: 30px;
+    background-color: #f7f8fa;
+    margin-top: -85px;
+}
+
+.ab-h{
+    font-family: 'Poppins', sans-serif;
+    color: #222222;
+    margin-top: 0px;
+    font-style: normal;
+    font-weight: 700;
+    text-transform: normal;
+}
+
+.ab-p{
+
+    font-family: 'Roboto', sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    color: #777777;
+    font-size: 16px;
+   
+}
+.ab-1{
+    width: 30%;
+    padding: 60px  200px  30px 200px ;
+    background-color: rgb(235, 184, 89);
+}

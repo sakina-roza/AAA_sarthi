@@ -1,0 +1,60 @@
+.props01-container{
+    padding: 0;
+    margin: 0;
+    width: auto;
+    height: auto;
+
+}
+
+#props01-img{
+    width: 250px;
+    height: 380px;
+}
+
+.props01-txt-container{
+    width: 250px;
+}
+
+#props-h1{
+
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    width: 250px;
+    text-align: center;
+}
+
+#props-h1:hover{
+    color: #ff5600;
+    transition: 0.3s ease-in-out;
+}
+
+#props-h3-0{
+    font-family: 'Roboto', sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    color: #777777;
+    font-size: 16px;
+    width: 250px;
+    text-decoration:line-through;
+    text-align: center;
+    margin-bottom: -15px;
+}
+
+#props-h3{
+    font-size: 18px;
+    font-family: 'Roboto', sans-serif;
+    color: #ff5600;
+    font-weight: 600;
+    display: block;
+    line-height: 1;
+    text-align: center;
+    margin-bottom: -15px;
+}
+
+#props-h4{
+    color: #5d9d01;
+    font-weight: bolder;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1;
+    text-align: center;
+}
